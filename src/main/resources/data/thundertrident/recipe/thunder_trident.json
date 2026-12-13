@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "DLD",
+    " T ",
+    " B "
+  ],
+  "key": {
+    "D": "minecraft:diamond",
+    "L": "minecraft:lightning_rod",
+    "T": "minecraft:trident",
+    "B": "minecraft:breeze_rod"
+  },
+  "result": {
+    "id": "thundertrident:thunder_trident",
+    "count": 1
+  }
+}
